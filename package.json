@@ -26,7 +26,7 @@
     "@radix-ui/react-tabs": "^1.1.13",
     "@react-pdf/renderer": "^4.3.2",
     "@remotion/player": "^4.0.409",
-    "@sentry/nextjs": "^10.38.0",
+    "@sentry/nextjs": "^10.78.2",
     "@supabase/ssr": "^0.8.0",
     "@supabase/supabase-js": "^2.91.0",
     "@types/uuid": "^10.0.0",
@@ -38,7 +38,7 @@
     "ics": "^3.8.1",
     "inngest": "^3.49.3",
     "lucide-react": "^0.563.0",
-    "next": "15.5.12",
+    "next": "16.5.3",
     "next-themes": "^0.4.6",
     "nextjs-toploader": "^3.9.17",
     "pdf-parse": "^1.1.1",
@@ -53,7 +53,7 @@
     "tailwind-merge": "^3.4.0",
     "twilio": "^5.12.0",
     "uuid": "^13.0.0",
-    "zod": "^4.3.6"
+    "zod": "^4.6.6"
   },
   "devDependencies": {
     "@playwright/test": "^1.58.1",
@@ -67,6 +67,6 @@
     "eslint-config-next": "15.5.12",
     "tailwindcss": "^4",
     "typescript": "^5",
-    "vercel": "^47.0.4"
+    "vercel": "^69.5.0"
   }
 }
